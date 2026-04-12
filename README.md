@@ -155,6 +155,8 @@ Interested in sponsoring this project? Feel free to reach out!
 - [Couchbase MCP Server](mcp_ai_agents/couchbase_mcp_server) - Couchbase database integration with MCP.
 - [ScaleKit Exa MCP Security](mcp_ai_agents/scalekit-exa-mcp-security) - Security-focused MCP integration with Exa.
 - [Docker E2B MCP Agent](mcp_ai_agents/e2b_docker_mcp_agent) - Secure AI Agent for running Agents in Sandbox with Docker MCP Gateway access
+- [toprank](https://github.com/nowork-studio/toprank) - Open-source Claude Code plugin with SEO and Google Ads skills.
+
 
 ### 🧠 Memory Agents
 
